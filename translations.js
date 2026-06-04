@@ -57,8 +57,12 @@ event1_highlight: "<strong>Access the program</strong> <a href=\"https://odet.pt
 
     // OFICINAS PAGE
 
+    workshop_build_title_cabos: "CABLE WORKSHOP (=^-ω-^=)",
+    workshop_build_credits_cabos: "9 May 2026<br>União Setubalense, Setúbal",
+    workshop_build_desc_cabos: "Documentation from the CSOM – C(ABL)ES workshop at the 2nd Popular Technology Festival, held at União Setubalense. In this workshop we learned how to make a variety of practical and stylish cables! Long live autonomy and popular self-organization!<br><br>Congratulations to the festival team for putting together this incredible gathering ｡.•¨•♬✧<br>𝟙𝟛𝟙𝟚 🔥",
+
     workshop_sampler_title: "Build a Sampler",
-    workshop_sampler_credits: "February 7, 2026<br>Damas, Lisbon",
+    workshop_sampler_credits: "7 February 2026<br>Damas, Lisbon",
     workshop_sampler_desc: "Using a module with an integrated circuit and a microphone, we will solder several components and build a UOꙨOU Sampler. It has two mini-jack IN/OUT outputs that you can connect to another audio source or directly to a speaker. It has non-volatile memory, which means that if you turn it off and on again, the sample will remain stored. It is powered by a 9-volt battery.",
 
 
@@ -67,11 +71,11 @@ event1_highlight: "<strong>Access the program</strong> <a href=\"https://odet.pt
     workshops_about_desc: "CSOM workshops are spaces for learning, sharing, and experimentation. Open to everyone, whether you have experience in electronics or not.",
 
     workshop_build_title: "Build Your Own Electro-Acoustic Box",
-    workshop_build_credits: "September 14, 2025<br>Escola do Povo at Festival Clarão, Sintra",
+    workshop_build_credits: "14 September 2025<br>Escola do Povo at Festival Clarão, Sintra",
     workshop_build_desc: "In this workshop we will learn how to solder and build an electro-acoustic box made with piezo microphones and springs. It has a mini-jack audio output so you can connect it directly to a speaker or to effects pedals.",
 
     workshop_photosynth_title: "Build a PHOTOSYNTH",
-    workshop_photosynth_credits: "August 23, 2025<br>Casa das Artes Bissaya Barreto, Coimbra",
+    workshop_photosynth_credits: "23 August 2025<br>Casa das Artes Bissaya Barreto, Coimbra",
     workshop_photosynth_desc: "In this workshop, we’ll learn to build a PHOTOSYNTH 𓆙𓆙𓆙 — a synthesizer that works with photosensitive cells. These cells convert light intensity into an electrical signal that controls the frequency and modulation of the generated sound. You can play it with your hand by moving closer or farther to let in more or less light. You can also use a flashlight or other light source to create different sounds.",
 
     toke_title: "SYNTH TOKE",
