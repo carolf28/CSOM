@@ -22,19 +22,13 @@ const translations = {
    
     events_upcoming_title: "Upcoming Events",
 
-    // Event setubal
-event9_title: "Oficina CSOM – H(Á CAB)OS (=^-ω-^=) ✴︎ 9 May (Saturday) 2–5pm ✴︎ União Setubalense",
-event9_date: "09/05/2026",
-event9_location: "Setúbal, Portugal",
-event9_desc1: "Come make your own cables! In this workshop we’ll learn how to solder and make cables with different connectors — jack, mini-jack, and USB.<br><br>We’ll have colorful cables so you can spice up your setup. If you have cables at home that you want to remake, modify, or recycle, bring them along!<br><br>FREE (^o^)",
-event9_highlight: "<strong>Sign up</strong> <a href=\"mailto:odet.setubal@proton.me\" target=\"_blank\">here</a>",
+    // Event 1
+event10_title: "Workshop BARULHÁRIO – 𝑒𝓈𝓉𝓇𝑒𝓁𝒶 𝒹𝑜 𝓃𝑜𝒾𝓈𝑒 ＊•̩̩͙✩•̩̩͙˚ ✴︎ 20 June (Saturday) 3–6pm ✴︎ Sociedade Recreativa Artística Farense",
+event10_date: "20/06/2026",
+event10_location: "Faro, Portugal",
+event10_desc1: "In this workshop, we will build 𝑒𝓈𝓉𝓇𝑒𝓁𝒶 𝒹𝑜 𝓃𝑜𝒾𝓈𝑒 ＊•̩̩͙✩•̩̩͙˚ — a portable synthesizer with 2 oscillators and a built-in speaker.<br><br>We’ll start by decorating the synth box using paint, colored pens, glitter, and anything goes!<br><br>Then we’ll explore how sound and electricity work while assembling an electronic circuit on a breadboard.<br><br>At the end, you can take home a portable synthesizer powered by a 9V battery — ready for lots of sonic experimentation!<br><br>Age: 7–12 years<br>Activity open to families<br><br>This is a BARULHÁRIO workshop, part of CSOM activities as an educational proposal for sound exploration for children and teenagers.",
+event10_highlight: "<strong>Register at</strong> <a href=\"mailto:sraf@sraf.pt\" target=\"_blank\">sraf@sraf.pt</a>",
 
-     // Event 1
-     event1_title: "CSOM Workshop ✴︎ 9 May ✴︎ 2nd Popular Technology Festival of Setúbal",
-event1_date: "09/05/2026",
-event1_location: "Setúbal, Portugal",
-event1_desc1: "Repair, Share, Resist: The 2nd Popular Technology Festival of Setúbal takes place on May 9 and 10, between União Setubalense and Mercado do Livramento, to explore alternatives to the dominance of big tech companies and imagine more sustainable and democratic digital futures.<br><br>The program includes repair cafés, free software workshops, Linux installation sessions, science and engineering talks, as well as open data workshops, collective mapping, and Wikimedia projects.<br><br>The festival also promotes discussions on the social and political impacts of technology, addressing topics such as agroecology, tech cooperatives, digital surveillance, and power dynamics in technological development.<br><br>More than an event, it is a space of co-creation and resistance, where hackers, makers, programmers, free software enthusiasts, and digital rights advocates come together with feminist movements, climate justice collectives, and other social initiatives to build shared paths toward a sustainable, collective, and free technological future.",
-event1_highlight: "<strong>Access the program</strong> <a href=\"https://odet.pt/festival/2026/\" target=\"_blank\">here</a>",
 
     start_button_text: "[click the copper stripes]",
 
