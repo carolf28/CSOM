@@ -23,12 +23,16 @@ const translations = {
     events_upcoming_title: "Upcoming Events",
 
     // Event 1
-event10_title: "Workshop BARULHÁRIO – 𝑒𝓈𝓉𝓇𝑒𝓁𝒶 𝒹𝑜 𝓃𝑜𝒾𝓈𝑒 ＊•̩̩͙✩•̩̩͙˚ ✴︎ 20 June (Saturday) 3–6pm ✴︎ Sociedade Recreativa Artística Farense",
-event10_date: "20/06/2026",
-event10_location: "Faro, Portugal",
-event10_desc1: "In this workshop, we will build 𝑒𝓈𝓉𝓇𝑒𝓁𝒶 𝒹𝑜 𝓃𝑜𝒾𝓈𝑒 ＊•̩̩͙✩•̩̩͙˚ — a portable synthesizer with 2 oscillators and a built-in speaker.<br><br>We’ll start by decorating the synth box using paint, colored pens, glitter, and anything goes!<br><br>Then we’ll explore how sound and electricity work while assembling an electronic circuit on a breadboard.<br><br>At the end, you can take home a portable synthesizer powered by a 9V battery — ready for lots of sonic experimentation!<br><br>Age: 7–12 years<br>Activity open to families<br><br>This is a BARULHÁRIO workshop, part of CSOM activities as an educational proposal for sound exploration for children and teenagers.",
-event10_highlight: "<strong>Register at</strong> <a href=\"mailto:sraf@sraf.pt\" target=\"_blank\">sraf@sraf.pt</a>",
+// Event 11
+event10_title: "After a well-spent summer ؛ଓ⋆.ೃ𐦍*:･⋆𐦍.ೃ࿔:･, we're back with our workshops and we've invited our friend Felice Furioso to make a Bed of Nails (*)",
 
+event10_date: "17/10/2026",
+
+event10_location: "Paço de Arcos",
+
+event10_desc1: "This circuit explores the positive feedback of an LM358 operational amplifier to generate oscillations and noise. When you touch certain nails, you are introducing the electrical resistance of your body into the circuit.<br><br>Age: +14<br>Duration: 4h<br>Time: 2–6pm<br>Price: 25 🦋<br><br>(*) Bed of Nails is a creation by Dirty Electronics.",
+
+event10_highlight: "<strong>More info and workshop registration:</strong> <a href=\"mailto:csom@riseup.net\" target=\"_blank\">csom@riseup.net</a>",
 
     start_button_text: "[click the copper stripes]",
 
