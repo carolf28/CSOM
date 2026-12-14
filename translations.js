@@ -23,17 +23,13 @@ const translations = {
    
     events_upcoming_title: "Upcoming Events",
 
+    // T-shirts event card
+    event_tshirts_title: "New CSOM T-shirts 🧚‍♀️〰️🎶",
+    event_tshirts_desc: "ºººººººººº We're sooooo happy to announce the new CSOM t-shirts designed by <strong>Elliot Charrua</strong> !!! They come in white, pink and jade green 🌟📯<br><br>If you want to show off this t-shirt and support CSOM, send us a message or an email at <a href=\"mailto:csom@riseup.net\">csom@riseup.net</a> 💌",
+    event_tshirts_highlight: "<strong>Price:</strong> 20 sons 🎶",
+
     // Event 1
 // Event 11
-event10_title: "After a well-spent summer ؛ଓ⋆.ೃ𐦍*:･⋆𐦍.ೃ࿔:･, we're back with our workshops and we've invited our friend Felice Furioso to make a Bed of Nails (*)",
-
-event10_date: "17/10/2026",
-
-event10_location: "Paço de Arcos",
-
-event10_desc1: "This circuit explores the positive feedback of an LM358 operational amplifier to generate oscillations and noise. When you touch certain nails, you are introducing the electrical resistance of your body into the circuit.<br><br>Age: +14<br>Duration: 4h<br>Time: 2–6pm<br>Price: 25 🦋<br><br>(*) Bed of Nails is a creation by Dirty Electronics.",
-
-event10_highlight: "<strong>More info and workshop registration:</strong> <a href=\"mailto:csom@riseup.net\" target=\"_blank\">csom@riseup.net</a>",
 
     start_button_text: "[click the copper stripes]",
 

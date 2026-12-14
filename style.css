@@ -407,7 +407,7 @@ font-family: 'KiRegular';
 ========================= */
 .event-title {
   font-family: 'KiBold';
-  font-size: calc(clamp(0.95rem, 2.5vw, 1.1rem) * var(--font-scale));
+  font-size: calc(clamp(1.05rem, 2.5vw, 1.25rem) * var(--font-scale));
   margin-bottom: clamp(1rem, 2.5vw, 1.2rem);
  line-height: 1.5;
 }
@@ -448,7 +448,7 @@ font-family: 'KiRegular';
 ========================= */
 .event-description {
   margin-bottom: 1.2rem;
-  font-size: calc(0.8rem * var(--font-scale));
+  font-size: calc(0.95rem * var(--font-scale));
   line-height: 1.5;
 }
 
@@ -488,7 +488,7 @@ font-family: 'KiRegular';
 #side-panel li,
 #side-panel span,
 #side-panel a {
-  font-size: calc(0.8rem * var(--font-scale));
+  font-size: calc(0.95rem * var(--font-scale));
 }
 
 strong {

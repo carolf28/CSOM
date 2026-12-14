@@ -194,3 +194,15 @@ body.tshirts .page-title {
   text-transform: uppercase;
   text-align: center;
 }
+
+/* nudge the title text down a little, same as the other pages */
+body.tshirts .page-title span {
+  display: block;
+  transform: translateY(1px);
+  line-height: 1.2rem;
+}
+
+.mobile-page-title span {
+  display: inline-block;
+  padding-top: 0.1em;
+}
