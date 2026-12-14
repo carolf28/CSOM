@@ -11,6 +11,7 @@ const translations = {
     nav_barulhario: "Barulhário",
     nav_oficinascsom: "CSOM Workshops",
     nav_criacoescsom: "CSOM Creations",
+    nav_tshirts: "T-Shirts",
     nav_contacto: "Contact",
 
     // INDEX HTML
@@ -134,6 +135,15 @@ event10_highlight: "<strong>More info and workshop registration:</strong> <a hre
     
     // Criassons PAGE
     creations_title: "CSOM Creations",
+    tshirts_title: "T-Shirts",
+    tshirts_intro_title: "CSOM T-shirts",
+    tshirts_intro_desc: "ºººººººººº We're sooooo happy to announce the new CSOM t-shirts designed by <strong>Elliot Charrua</strong> !!! They come in white, pink and jade green 🌟📯<br><br>If you want to show off this t-shirt and support CSOM, send us a message or an email at <a href=\"mailto:csom@riseup.net\">csom@riseup.net</a> 💌",
+    tshirts_price: "Price: 20 sons 🎶",
+    tshirts_rosa: "Pink",
+    tshirts_verde: "Jade green",
+    tshirts_branco: "White",
+    tshirts_costas: "Back",
+    tshirts_desenho: "Drawing by Elliot Charrua",
     mixer_legend: "4-CHANNEL MIXER"
 
 

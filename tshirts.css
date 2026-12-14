@@ -1,0 +1,196 @@
+/* =========================
+   T-SHIRTS PAGE
+========================= */
+@keyframes fadeSlideUp {
+  0%   { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body.tshirts {
+  background-color: #f7f7f7;
+  overflow: auto !important; /* enable scrolling */
+}
+
+/* dotted background, same as Barulhário / Oficinas */
+body.tshirts::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(
+    rgba(175, 140, 190, 0.18) 1px,
+    transparent 2px
+  );
+  background-size: 1.5em 1.5em;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* page title tag (top left) */
+body.tshirts .page-title {
+  position: absolute;
+  top: clamp(1.5rem, 2vw, 1.5rem);
+  left: clamp(1.5rem, 2vw, 1.5rem);
+  height: 2.4rem;
+  padding: 0 0.5em;
+  padding-top: 0.1em;
+  background-color: #85fca1;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'KiRegular';
+  font-size: calc(1.4rem * var(--font-scale));
+  line-height: normal;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  border-radius: 8px;
+}
+
+.tshirts-main {
+  padding:
+    clamp(9rem, 12vw, 12rem)
+    clamp(1.5rem, 6vw, 6rem)
+    clamp(3rem, 7vw, 6rem);
+  max-width: 1400px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3rem, 8vw, 6rem);
+}
+
+/* fade in, like the other pages */
+.tshirts-sobre,
+.tshirt-item {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* =========================
+   INTRO (same style as "O que é o Barulhário?")
+========================= */
+.tshirts-sobre {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: flex-start;
+}
+
+.sobre-title {
+  padding: 0.5rem 0.8rem;
+  background-color: #D3D7FF;
+  display: inline-flex;
+  align-items: center;
+  font-family: 'KiBold';
+  font-size: calc(clamp(1.3rem, 2vw, 1.8rem) * var(--font-scale));
+  line-height: 1.2;
+  text-transform: uppercase;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.sobre-title span {
+  display: inline-block;
+  padding-top: 0.1em;
+}
+
+.sobre-description {
+  font-family: 'KiRegular';
+  font-size: calc(clamp(1rem, 2.5vw, 1.3rem) * var(--font-scale));
+  line-height: 1.7;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.sobre-description a {
+  color: inherit;
+}
+
+/* price pill, same colour as the menu buttons */
+.tshirts-price {
+  display: inline-block;
+  margin: 1.5rem 0 0;
+  padding: 0.5rem 1.1rem 0.4rem;
+  background-color: #E8FD94;
+  border-radius: 50px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  font-family: 'KiBold';
+  font-size: calc(clamp(1rem, 2.5vw, 1.3rem) * var(--font-scale));
+  text-transform: uppercase;
+}
+
+/* =========================
+   PHOTOS: all visible at once, no slideshow
+   3 per row on desktop (last row centred), 2 on tablet, 1 on phone
+========================= */
+.tshirts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(1.5rem, 3vw, 3rem);
+}
+
+.tshirt-item {
+  margin: 0;
+  width: calc((100% - 2 * clamp(1.5rem, 3vw, 3rem)) / 3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tshirt-item img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 1.2rem;
+  display: block;
+}
+
+.tshirt-item figcaption {
+  margin-top: 0.7rem;
+  font-family: 'KiRegular';
+  font-size: calc(clamp(0.9rem, 2vw, 1.1rem) * var(--font-scale));
+  text-transform: uppercase;
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .tshirt-item {
+    width: calc((100% - clamp(1.5rem, 3vw, 3rem)) / 2);
+  }
+}
+
+@media (max-width: 700px) {
+  body.tshirts .page-title {
+    display: none;
+  }
+
+  .tshirts-sobre {
+    grid-template-columns: 1fr;
+  }
+
+  .tshirt-item {
+    width: 100%;
+  }
+}
+
+/* title shown above the content on phones */
+.mobile-page-title {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 0.3em 0.6em;
+  background-color: #85fca1;
+  border-radius: 8px;
+  font-family: 'KiRegular';
+  font-size: calc(clamp(1.6rem, 2.5vw, 1.8rem) * var(--font-scale));
+  text-transform: uppercase;
+  text-align: center;
+}

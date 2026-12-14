@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-Shirts</title>
+
+  <!-- Base styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tshirts.css" />
+</head>
+
+<body class="tshirts">
+<div id="ui">
+  <nav>
+  <!-- Logo -->
+  <div id="logo-container">
+   <a href="index.html"> <img src="logoimage.png" alt="CSOM Logo" id="logo-image">
+    </a>
+  </div>
+
+    <div class="page-title">
+  <span data-i18n="tshirts_title">T-Shirts</span>
+</div>
+
+    <div class="menu-wrapper">
+  <div class="menu-btn-group">
+    <button id="lang-btn">EN</button>
+    <div id="menu-button">Menu</div>
+  </div>
+      <div id="nav-links-wrapper">
+    <a href="quemsomos.html" class="nav-btn" data-i18n="nav_quemsomos">Quem Somos</a>
+    <a href="barulhario.html" class="nav-btn" data-i18n="nav_barulhario">Barulhário</a>
+    <a href="oficinascsom.html" class="nav-btn" data-i18n="nav_oficinascsom">Oficinas Csom</a>
+    <a href="criacoescsom.html" class="nav-btn" data-i18n="nav_criacoescsom">Criações Csom</a>
+    <a href="tshirts.html" class="nav-btn" data-i18n="nav_tshirts">T-Shirts</a>
+    <a href="/quemsomos.html#contacto" class="nav-btn" data-i18n="nav_contacto">Contacto</a>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="tshirts-main">
+
+  <!-- INTRO -->
+  <section class="tshirts-sobre">
+    <div class="sobre-title"><span data-i18n="tshirts_intro_title">T-shirts CSOM</span></div>
+
+    <div>
+      <p class="sobre-description" data-i18n="tshirts_intro_desc">
+ºººººººººº Estamos muitoooo felizes por anunciar as novas tshirts do CSOM desenhadas por <strong>Elliot Charrua</strong> !!! Estão disponíveis em branco, rosa e verde jade 🌟📯
+<br><br>
+Se queres pausar com esta tshirt e apoiar o CSOM, manda-nos mensagem ou e-mail para <a href="mailto:csom@riseup.net">csom@riseup.net</a> 💌
+      </p>
+
+      <p class="tshirts-price" data-i18n="tshirts_price">Preço: 20 sons 🎶</p>
+    </div>
+  </section>
+
+  <!-- PHOTOS -->
+  <section class="tshirts-grid">
+    <figure class="tshirt-item">
+      <img src="tshirts/tshirt-rosa.webp" alt="T-shirt CSOM rosa" loading="lazy">
+      <figcaption data-i18n="tshirts_rosa">Rosa</figcaption>
+    </figure>
+
+    <figure class="tshirt-item">
+      <img src="tshirts/tshirt-verde-jade.webp" alt="T-shirt CSOM verde jade" loading="lazy">
+      <figcaption data-i18n="tshirts_verde">Verde jade</figcaption>
+    </figure>
+
+    <figure class="tshirt-item">
+      <img src="tshirts/tshirt-branco.webp" alt="T-shirt CSOM branca" loading="lazy">
+      <figcaption data-i18n="tshirts_branco">Branco</figcaption>
+    </figure>
+
+    <figure class="tshirt-item">
+      <img src="tshirts/tshirt-costas.webp" alt="Costas da t-shirt CSOM" loading="lazy">
+      <figcaption data-i18n="tshirts_costas">Costas</figcaption>
+    </figure>
+
+    <figure class="tshirt-item">
+      <img src="tshirts/tshirt-desenho.webp" alt="Desenho É NOIS por Elliot Charrua" loading="lazy">
+      <figcaption data-i18n="tshirts_desenho">Desenho por Elliot Charrua</figcaption>
+    </figure>
+  </section>
+
+</main>
+
+  <!-- SOCIAL BUTTONS -->
+  <div id="social-buttons">
+  <a href="mailto:csom@riseup.net" class="social-btn">
+    <img src="mail.png" alt="Mail">
+  </a>
+  <a href="https://instagram.com/csom____" class="social-btn" target="_blank">
+    <img src="instagram-logo.png" alt="Instagram">
+  </a>
+  </div>
+
+  <script src="styles.js"></script>
+  <script src="menu.js"></script>
+  <script src="tshirts.js"></script>
+  <script type="module">
+  import { initLanguage } from './translations.js';
+
+  initLanguage("#lang-btn");
+</script>
+
+</body>
+</html>
