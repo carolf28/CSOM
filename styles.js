@@ -116,3 +116,40 @@ window.addEventListener('scroll', () => {
 
   lastScroll = currentScroll <= 0 ? 0 : currentScroll;
 });
+
+
+// -----------------------------
+// Mail icon: copy email on click (instead of opening the mail app)
+// -----------------------------
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text);
+  }
+  // Fallback for older browsers / non-https
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } finally { ta.remove(); }
+  return Promise.resolve();
+}
+
+document.querySelectorAll('.copy-email').forEach((link) => {
+  const toast = document.createElement('span');
+  toast.className = 'copy-toast';
+  toast.setAttribute('role', 'status');
+  link.appendChild(toast);
+  let timer;
+
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    copyText(link.dataset.email).then(() => {
+      toast.textContent = document.documentElement.lang === 'en' ? 'email copied!' : 'email copiado!';
+      toast.classList.add('show');
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove('show'), 1800);
+    });
+  });
+});

@@ -205,6 +205,8 @@ export function initLanguage(buttonSelector = "#lang-btn") {
 // Apply current language to all elements
 // ---------------------
 function applyLanguage() {
+  document.documentElement.lang = currentLang;
+
   // Translate innerHTML elements
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.getAttribute("data-i18n");

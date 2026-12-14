@@ -736,3 +736,34 @@ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
   font-weight: 500;
 }
 
+
+/* =========================
+   MAIL ICON "EMAIL COPIED" MESSAGE
+========================= */
+.social-btn.copy-email {
+  position: relative;
+  cursor: copy;
+}
+
+.copy-toast {
+  position: absolute;
+  right: calc(100% + 0.6rem);
+  top: 50%;
+  transform: translate(0.5rem, -50%);
+  white-space: nowrap;
+  background: #ff93e2;
+  color: #000;
+  font-family: 'KiRegular';
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.copy-toast.show {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
