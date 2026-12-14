@@ -30,8 +30,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     showSlide(currentIndex);
 
-    nextBtn.addEventListener("click", nextSlide);
-    prevBtn.addEventListener("click", prevSlide);
+    if (nextBtn) nextBtn.addEventListener("click", nextSlide);
+    if (prevBtn) prevBtn.addEventListener("click", prevSlide);
   });
 
   // =========================

@@ -55,6 +55,14 @@ event10_highlight: "<strong>More info and workshop registration:</strong> <a hre
 
     // OFICINAS PAGE
 
+    workshop_asmr_title: "CSOM WORKSHOP “ASMR (AMIGAS DO SOM MEGA RADICAL)”",
+    workshop_asmr_credits: "5 December 2026<br>Festival Cometa at ZABRA",
+    workshop_asmr_desc: "In this workshop we will solder and build contact microphones (piezos) and explore the resonances of different instruments, surfaces and sound objects. At the end, we will try out the microphones with different effects and pedals, and discover new possibilities for mega radical listening and sound-making 🧚‍♀️〰️🎶.",
+
+    workshop_bednails_title: "CSOM WORKSHOP “BED OF NAILS”",
+    workshop_bednails_credits: "17 October 2026<br>Paço de Arcos",
+    workshop_bednails_desc: "After a well-spent summer ଓ⋆.ೃ𐦍*:･⋆𐦍.ೃ࿔*:･, we came back to our workshops and invited our friend Felice Furioso to make a Bed of Nails (*).<br><br>This circuit explores the positive feedback of an LM358 operational amplifier to generate oscillations and noise. When you touch certain nails, you introduce your body's electrical resistance into the circuit.<br><br>We learned a new circuit, hammered, painted and put everything together among new and old friends :) and at the end we tried everything out before heading to the Acampada no Rossio!<br><br>(*) Bed of Nails is a creation by Dirty Electronics.",
+
     workshop_build_title_cabos: "CABLE WORKSHOP (=^-ω-^=)",
     workshop_build_credits_cabos: "9 May 2026<br>União Setubalense, Setúbal",
     workshop_build_desc_cabos: "Documentation from the CSOM – C(ABL)ES workshop at the 2nd Popular Technology Festival, held at União Setubalense. In this workshop we learned how to make a variety of practical and stylish cables! Long live autonomy and popular self-organization!<br><br>Congratulations to the festival team for putting together this incredible gathering ｡.•¨•♬✧<br>𝟙𝟛𝟙𝟚 🔥",
