@@ -103,6 +103,10 @@ event10_highlight: "<strong>More info and workshop registration:</strong> <a hre
     barulhario_title: "What is Barulhário?",
     barulhario_description: "Barulhário is part of CSOM as an educational program focused on sound for children and teenagers. Collective listening, sound experimentation, self-built musical instruments, and much more.",
 
+    barulhario_estrela_title: "BARULHÁRIO WORKSHOP “𝑒𝓈𝓉𝓇𝑒𝓁𝒶 𝒹𝑜 𝓃𝑜𝒾𝓈𝑒”",
+    barulhario_estrela_credits: "19 and 20 June 2026<br>Interzona Festival, Faro",
+    barulhario_estrela_description: "CSOM was at the Interzona festival in Faro to present the 𝑒𝓈𝓉𝓇𝑒𝓁𝒶 𝒹𝑜 𝓃𝑜𝒾𝓈𝑒 ＊•̩̩͙✩•̩̩͙˚ a portable synthesizer with 2 oscillators and a built-in speaker. We started by decorating the synth box with paint, coloured pens, glitter and anything goooes.<br><br>Then we discovered how sound and electricity work while building an electronic circuit on a breadboard. In the end, everyone took home a portable synthesizer powered by a 9V battery — ready for loooots of csonic experiments!",
+
     barulhario_funchal_title: "Noise Painting",
     barulhario_funchal_credits: "4 April 2026<br>Rua do Quebra Costas 33, Funchal",
     barulhario_funchal_description: "In this workshop, painting turned into noise! We talked about sound and electricity, and learned how to assemble an electronic circuit on a breadboard. Then, inspired by Ana Silva’s exhibition, we transformed our brushstrokes into a collective sound painting.",

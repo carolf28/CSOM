@@ -72,7 +72,7 @@ body.criaçoescsom .page-title {
   justify-content: center;
   align-items: center;
   font-family: 'KiRegular';
-  font-size: 1.4rem;
+  font-size: calc(1.4rem * var(--font-scale));
   line-height: normal;
   text-transform: uppercase;
   white-space: nowrap;
@@ -151,7 +151,7 @@ main.criaçoescsom {
   display: inline-block;
   margin-top: 0.5rem;  
   font-family: 'KiRegular';
-  font-size: clamp(0.9rem, 2vw, 1.3rem);
+  font-size: calc(clamp(0.9rem, 2vw, 1.3rem) * var(--font-scale));
   color: #000;
   background-color: rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(15px);
@@ -192,7 +192,7 @@ main.criaçoescsom {
   justify-content: center;
   pointer-events: auto;
   font-family: 'KiRegular';
-  font-size: clamp(1.6rem, 2.5vw, 1.8rem);
+  font-size: calc(clamp(1.6rem, 2.5vw, 1.8rem) * var(--font-scale));
 
   width: fit-content;
   padding: 0.3em 0.6em;

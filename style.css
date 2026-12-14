@@ -1,3 +1,18 @@
+/* =========================
+   FONT SIZE CONTROL
+   Change these numbers to make all text bigger/smaller
+   (1 = original size, 0.9 = 10% smaller)
+========================= */
+:root {
+  --font-scale: 0.85;   /* desktop, tablets and narrow windows */
+}
+
+@media (max-width: 480px) {
+  :root {
+    --font-scale: 0.95; /* phones */
+  }
+}
+
 /* FONTS */
 @font-face {
   font-family: 'KiRegular';
@@ -128,7 +143,7 @@ nav {
 /* Responsive button size */
 height: clamp(3rem, 6vw, 3.4rem);        
 padding: 0 clamp(1.05em, 4vw, 1.3em);  
-font-size: clamp(1.3rem, 3.5vw, 1.4rem); 
+font-size: calc(clamp(1.3rem, 3.5vw, 1.4rem) * var(--font-scale)); 
 }
 
 #menu-button:hover {
@@ -156,7 +171,7 @@ background: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   width: clamp(3rem, 6vw, 3.4rem); 
   height: clamp(3rem, 6vw, 3.4rem);
-  font-size: clamp(1.3rem, 3.5vw, 1.4rem); 
+  font-size: calc(clamp(1.3rem, 3.5vw, 1.4rem) * var(--font-scale)); 
   border: none;
   color: #8e97f9;
 }
@@ -214,7 +229,7 @@ nav.open #nav-links-wrapper {
 /* Responsive button size */
 height: clamp(3rem, 6vw, 3.4rem);      
 padding: 0 clamp(1.05em, 4vw, 1.3em);  
-font-size: clamp(1.3rem, 3.5vw, 1.4rem);
+font-size: calc(clamp(1.3rem, 3.5vw, 1.4rem) * var(--font-scale));
 }
 
 
@@ -266,7 +281,7 @@ font-size: clamp(1.3rem, 3.5vw, 1.4rem);
   align-items: center;
 }
 .side-label {
-font-size: clamp(0.9rem, 2.5vw, 1.3rem);
+font-size: calc(clamp(0.9rem, 2.5vw, 1.3rem) * var(--font-scale));
 font-family: 'KiRegular';
   font-weight: 600;
   letter-spacing: 0.15em;
@@ -319,7 +334,7 @@ font-family: 'KiRegular';
    PANEL HEADER
 ========================= */
 #side-panel h2 {
-  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  font-size: calc(clamp(1.4rem, 3vw, 1.75rem) * var(--font-scale));
   margin-top: clamp(0.1rem, 1vw, 0.3rem);
   margin-bottom: clamp(0.1rem, 1vw, 1.5rem);
  font-family: 'KiBold';
@@ -392,7 +407,7 @@ font-family: 'KiRegular';
 ========================= */
 .event-title {
   font-family: 'KiBold';
-  font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+  font-size: calc(clamp(0.95rem, 2.5vw, 1.1rem) * var(--font-scale));
   margin-bottom: clamp(1rem, 2.5vw, 1.2rem);
  line-height: 1.5;
 }
@@ -423,7 +438,7 @@ font-family: 'KiRegular';
   display: flex;
   justify-content: space-between;
   font-family: 'KiBold';
-  font-size: 0.9rem;
+  font-size: calc(0.9rem * var(--font-scale));
   margin-bottom: 1.2rem;
   opacity: 0.75;
 }
@@ -433,7 +448,7 @@ font-family: 'KiRegular';
 ========================= */
 .event-description {
   margin-bottom: 1.2rem;
-  font-size: 0.8rem;
+  font-size: calc(0.8rem * var(--font-scale));
   line-height: 1.5;
 }
 
@@ -457,7 +472,7 @@ font-family: 'KiRegular';
 ========================= */
 .event-info {
   margin-top: 1.2rem;
-  font-size: 0.9rem;
+  font-size: calc(0.9rem * var(--font-scale));
   opacity: 0.85;
 }
 
@@ -473,7 +488,7 @@ font-family: 'KiRegular';
 #side-panel li,
 #side-panel span,
 #side-panel a {
-  font-size: 0.8rem;
+  font-size: calc(0.8rem * var(--font-scale));
 }
 
 strong {
@@ -500,7 +515,7 @@ strong {
 
 
 .start-text {
-  font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+  font-size: calc(clamp(0.8rem, 2.5vw, 0.9rem) * var(--font-scale));
   font-family: 'KiRegular';
   color: #000;
   background: none;
@@ -598,7 +613,7 @@ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
   }
 
   .side-label {
-    font-size: clamp(1.1rem, 2.5vw, 1.2rem);
+    font-size: calc(clamp(1.1rem, 2.5vw, 1.2rem) * var(--font-scale));
     padding-top: 0.2em;
     letter-spacing: 0.1em;
   }
@@ -730,7 +745,7 @@ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
   text-align: center;
   max-width: 300px;
   line-height: 1.7;
-  font-size: 1rem;
+  font-size: calc(1rem * var(--font-scale));
   font-family: 'KiRegular';
   color: #333;
   font-weight: 500;
@@ -754,7 +769,7 @@ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
   background: #ff93e2;
   color: #000;
   font-family: 'KiRegular';
-  font-size: 0.85rem;
+  font-size: calc(0.85rem * var(--font-scale));
   padding: 0.5rem 1rem;
   border-radius: 2rem;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
